@@ -1,135 +1,135 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Examen: El Continente Americano</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; background-color: #f4f4f9; color: #333; }
-        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        h1 { text-align: center; color: #2c3e50; }
-        .question { margin-bottom: 20px; padding: 15px; border-bottom: 1px solid #ddd; }
-        .question p { font-weight: bold; }
-        label { display: block; margin: 5px 0; cursor: pointer; }
-        button { display: block; width: 100%; padding: 12px; background: #27ae60; color: white; border: none; font-size: 18px; border-radius: 5px; cursor: pointer; margin-top: 20px; }
-        button:hover { background: #219150; }
-        #result { margin-top: 20px; font-size: 22px; font-weight: bold; text-align: center; }
-    </style>
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Examen: El Continente Americano</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; background-color: #f4f4f9; color: #333; }
+            .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+            h1 { text-align: center; color: #2c3e50; }
+            .question { margin-bottom: 20px; padding: 15px; border-bottom: 1px solid #ddd; }
+            .question p { font-weight: bold; }
+            label { display: block; margin: 5px 0; cursor: pointer;
+            button { display: block; width: 100%; padding: 12px; background: #27ae60; color: white; border: none; font-size: 18px; border-radius: 5px; cursor: pointer; margin-top: 20px; }
+            button:hover { background: #219150; }
+            #result { margin-top: 20px; font-size: 22px; font-weight: bold; text-align: center; }
+        </style>
+    </head>
+    <body>
 
-<div class="container">
-    <h1>Evaluación de Geografía: América</h1>
-    <form id="quizForm">
+    <div class="container">
+        <h1>Evaluación de Geografía: América</h1>
+        <form id="quizForm">
 
-        <div class="question">
-            <p>1. De acuerdo con las características físicas de América, ¿cuáles son los subcontinentes y los supercontinentes antiguos de los que formaron parte?</p>
-            <label><input type="radio" name="q1" value="A"> A) Norteamérica (de Gondwana), Suramérica (de Laurasia) y Centroamérica.</label>
-            <label><input type="radio" name="q1" value="B"> B) Norteamérica (de Laurasia), Suramérica (de Gondwana) y Centroamérica (corredor de tierra).</label>
-            <label><input type="radio" name="q1" value="C"> C) América Anglosajona, América Latina y las Antillas.</label>
-            <label><input type="radio" name="q1" value="D"> D) Norteamérica, Centroamérica y las Islas Galápagos.</label>
-        </div>
+            <div class="question">
+                <p>1. De acuerdo con las características físicas de América, ¿cuáles son los subcontinentes y los supercontinentes antiguos de los que formaron parte?</p>
+                <label><input type="radio" name="q1" value="A"> A) Norteamérica (de Gondwana), Suramérica (de Laurasia) y Centroamérica.</label>
+                <label><input type="radio" name="q1" value="B"> B) Norteamérica (de Laurasia), Suramérica (de Gondwana) y Centroamérica (corredor de tierra).</label>
+                <label><input type="radio" name="q1" value="C"> C) América Anglosajona, América Latina y las Antillas.</label>
+                <label><input type="radio" name="q1" value="D"> D) Norteamérica, Centroamérica y las Islas Galápagos.</label>
+            </div>
 
-        <div class="question">
-            <p>2. ¿Cómo se divide culturalmente el continente americano y qué lenguas caracterizan a cada región?</p>
-            <label><input type="radio" name="q2" value="A"> A) América del Norte y América del Sur (inglés y español).</label>
-            <label><input type="radio" name="q2" value="B"> B) América Latina (inglés y portugués) y América Insular (francés).</label>
-            <label><input type="radio" name="q2" value="C"> C) América Anglosajona (origen sajón/inglés) y América Latina (lenguas romances/francés, portugués y español).</label>
-            <label><input type="radio" name="q2" value="D"> D) América Indígena y América Colonial.</label>
-        </div>
+            <div class="question">
+                <p>2. ¿Cómo se divide culturalmente el continente americano y qué lenguas caracterizan a cada región?</p>
+                <label><input type="radio" name="q2" value="A"> A) América del Norte y América del Sur (inglés y español).</label>
+                <label><input type="radio" name="q2" value="B"> B) América Latina (inglés y portugués) y América Insular (francés).</label>
+                <label><input type="radio" name="q2" value="C"> C) América Anglosajona (origen sajón/inglés) y América Latina (lenguas romances/francés, portugués y español).</label>
+                <label><input type="radio" name="q2" value="D"> D) América Indígena y América Colonial.</label>
+            </div>
 
-        <div class="question">
-            <p>3. ¿Cómo se llama el sistema montañoso joven ubicado en el costado occidental de Suramérica y cómo se originó?</p>
-            <label><input type="radio" name="q3" value="A"> A) Montes Apalaches, por erosión.</label>
-            <label><input type="radio" name="q3" value="B"> B) Cordillera de los Andes, por la convergencia entre las placas Suramericana y Nazca.</label>
-            <label><input type="radio" name="q3" value="C"> C) Sierra Madre Sur, por la placa del Caribe.</label>
-            <label><input type="radio" name="q3" value="D"> D) Montañas Rocosas, por sedimentación de ríos.</label>
-        </div>
+            <div class="question">
+                <p>3. ¿Cómo se llama el sistema montañoso joven ubicado en el costado occidental de Suramérica y cómo se originó?</p>
+                <label><input type="radio" name="q3" value="A"> A) Montes Apalaches, por erosión.</label>
+                <label><input type="radio" name="q3" value="B"> B) Cordillera de los Andes, por la convergencia entre las placas Suramericana y Nazca.</label>
+                <label><input type="radio" name="q3" value="C"> C) Sierra Madre Sur, por la placa del Caribe.</label>
+                <label><input type="radio" name="q3" value="D"> D) Montañas Rocosas, por sedimentación de ríos.</label>
+            </div>
 
-        <div class="question">
-            <p>4. ¿Qué formaciones del relieve americano se ubican al este, presentan origen antiguo, baja altura y poca actividad sísmica?</p>
-            <label><input type="radio" name="q4" value="A"> A) Las Antillas y el Cinturón de Fuego del Pacífico.</label>
-            <label><input type="radio" name="q4" value="B"> B) Las Montañas Rocosas y la Sierra Madre Occidental.</label>
-            <label><input type="radio" name="q4" value="C"> C) Los Apalaches, el escudo canadiense, y los escudos guayanés y brasileño.</label>
-            <label><input type="radio" name="q4" value="D"> D) La cordillera de los Andes y las Islas Aleutianas.</label>
-        </div>
+            <div class="question">
+                <p>4. ¿Qué formaciones del relieve americano se ubican al este, presentan origen antiguo, baja altura y poca actividad sísmica?</p>
+                <label><input type="radio" name="q4" value="A"> A) Las Antillas y el Cinturón de Fuego del Pacífico.</label>
+                <label><input type="radio" name="q4" value="B"> B) Las Montañas Rocosas y la Sierra Madre Occidental.</label>
+                <label><input type="radio" name="q4" value="C"> C) Los Apalaches, el escudo canadiense, y los escudos guayanés y brasileño.</label>
+                <label><input type="radio" name="q4" value="D"> D) La cordillera de los Andes y las Islas Aleutianas.</label>
+            </div>
 
-        <div class="question">
-            <p>5. ¿Cuáles son las características principales de los ríos que desembocan en la vertiente del océano Atlántico?</p>
-            <label><input type="radio" name="q5" value="A"> A) Son muy cortos y rápidos debido a la cercanía de las montañas.</label>
-            <label><input type="radio" name="q5" value="B"> B) Permanecen congelados casi todo el año.</label>
-            <label><input type="radio" name="q5" value="C"> C) Tienden a ser los más largos y caudalosos (como el Amazonas y el Mississippi).</label>
-            <label><input type="radio" name="q5" value="D"> D) No permiten la navegación ni la generación de energía hidroeléctrica.</label>
-        </div>
+            <div class="question">
+                <p>5. ¿Cuáles son las características principales de los ríos que desembocan en la vertiente del océano Atlántico?</p>
+                <label><input type="radio" name="q5" value="A"> A) Son muy cortos y rápidos debido a la cercanía de las montañas.</label>
+                <label><input type="radio" name="q5" value="B"> B) Permanecen congelados casi todo el año.</label>
+                <label><input type="radio" name="q5" value="C"> C) Tienden a ser los más largos y caudalosos (como el Amazonas y el Mississippi).</label>
+                <label><input type="radio" name="q5" value="D"> D) No permiten la navegación ni la generación de energía hidroeléctrica.</label>
+            </div>
 
-        <div class="question">
-            <p>6. ¿Cómo son los ríos que desembocan en la vertiente del océano Pacífico y a qué se debe esto?</p>
-            <label><input type="radio" name="q6" value="A"> A) Son más cortos y rápidos porque las elevadas cordilleras están en la costa occidental.</label>
-            <label><input type="radio" name="q6" value="B"> B) Son los más caudalosos del mundo debido a las grandes llanuras.</label>
-            <label><input type="radio" name="q6" value="C"> C) Desembocan en los Grandes Lagos por la plana topografía.</label>
-            <label><input type="radio" name="q6" value="D"> D) Nacen en la vertiente del Ártico y forman cascadas gigantes.</label>
-        </div>
+            <div class="question">
+                <p>6. ¿Cómo son los ríos que desembocan en la vertiente del océano Pacífico y a qué se debe esto?</p>
+                <label><input type="radio" name="q6" value="A"> A) Son más cortos y rápidos porque las elevadas cordilleras están en la costa occidental.</label>
+                <label><input type="radio" name="q6" value="B"> B) Son los más caudalosos del mundo debido a las grandes llanuras.</label>
+                <label><input type="radio" name="q6" value="C"> C) Desembocan en los Grandes Lagos por la plana topografía.</label>
+                <label><input type="radio" name="q6" value="D"> D) Nacen en la vertiente del Ártico y forman cascadas gigantes.</label>
+            </div>
 
-        <div class="question">
-            <p>7. ¿Cuál es la característica principal del lago Titicaca según la lectura?</p>
-            <label><input type="radio" name="q7" value="A"> A) Es el lago de agua dulce más grande de Norteamérica.</label>
-            <label><input type="radio" name="q7" value="B"> B) Es el lago navegable más alto del mundo (3811 m s. n. m.).</label>
-            <label><input type="radio" name="q7" value="C"> C) Es un lago salado situado en Centroamérica.</label>
-            <label><input type="radio" name="q7" value="D"> D) Es un lago congelado durante la mayor parte del año.</label>
-        </div>
+            <div class="question">
+                <p>7. ¿Cuál es la característica principal del lago Titicaca según la lectura?</p>
+                <label><input type="radio" name="q7" value="A"> A) Es el lago de agua dulce más grande de Norteamérica.</label>
+                <label><input type="radio" name="q7" value="B"> B) Es el lago navegable más alto del mundo (3811 m s. n. m.).</label>
+                <label><input type="radio" name="q7" value="C"> C) Es un lago salado situado en Centroamérica.</label>
+                <label><input type="radio" name="q7" value="D"> D) Es un lago congelado durante la mayor parte del año.</label>
+            </div>
 
-        <div class="question">
-            <p>8. ¿Qué clima se caracteriza por inviernos extremos y se ubica en la franja norte de Alaska y Canadá?</p>
-            <label><input type="radio" name="q8" value="A"> A) Seco desértico.</label>
-            <label><input type="radio" name="q8" value="B"> B) Tundra.</label>
-            <label><input type="radio" name="q8" value="C"> C) Templado.</label>
-            <label><input type="radio" name="q8" value="D"> D) Ecuatorial.</label>
-        </div>
+            <div class="question">
+                <p>8. ¿Qué clima se caracteriza por inviernos extremos y se ubica en la franja norte de Alaska y Canadá?</p>
+                <label><input type="radio" name="q8" value="A"> A) Seco desértico.</label>
+                <label><input type="radio" name="q8" value="B"> B) Tundra.</label>
+                <label><input type="radio" name="q8" value="C"> C) Templado.</label>
+                <label><input type="radio" name="q8" value="D"> D) Ecuatorial.</label>
+            </div>
 
-        <div class="question">
-            <p>9. ¿Cuál es la influencia de la selva del Amazonas en el clima global y continental?</p>
-            <label><input type="radio" name="q9" value="A"> A) Genera presiones frías en el Pacífico y reseca los vientos.</label>
-            <label><input type="radio" name="q9" value="B"> B) Canaliza la humedad, absorbe calor y ayuda al intercambio de gases en la atmósfera.</label>
-            <label><input type="radio" name="q9" value="C"> C) Evita la formación de pisos térmicos en los Andes.</label>
-            <label><input type="radio" name="q9" value="D"> D) Provoca la existencia de zonas de tundra en Suramérica.</label>
-        </div>
+            <div class="question">
+                <p>9. ¿Cuál es la influencia de la selva del Amazonas en el clima global y continental?</p>
+                <label><input type="radio" name="q9" value="A"> A) Genera presiones frías en el Pacífico y reseca los vientos.</label>
+                <label><input type="radio" name="q9" value="B"> B) Canaliza la humedad, absorbe calor y ayuda al intercambio de gases en la atmósfera.</label>
+                <label><input type="radio" name="q9" value="C"> C) Evita la formación de pisos térmicos en los Andes.</label>
+                <label><input type="radio" name="q9" value="D"> D) Provoca la existencia de zonas de tundra en Suramérica.</label>
+            </div>
 
-        <div class="question">
-            <p>10. ¿Cuáles fueron los dos primeros países de América en independizarse del dominio colonial?</p>
-            <label><input type="radio" name="q10" value="A"> A) Brasil (1822) y Colombia (1810).</label>
-            <label><input type="radio" name="q10" value="B"> B) México (1810) y Perú (1821).</label>
-            <label><input type="radio" name="q10" value="C"> C) Estados Unidos (4 de julio de 1776) e Haití (1.° de enero de 1804).</label>
-            <label><input type="radio" name="q10" value="D"> D) Argentina (1816) y Bolivia (1825).</label>
-        </div>
+            <div class="question">
+                <p>10. ¿Cuáles fueron los dos primeros países de América en independizarse del dominio colonial?</p>
+                <label><input type="radio" name="q10" value="A"> A) Brasil (1822) y Colombia (1810).</label>
+                <label><input type="radio" name="q10" value="B"> B) México (1810) y Perú (1821).</label>
+                <label><input type="radio" name="q10" value="C"> C) Estados Unidos (4 de julio de 1776) e Haití (1.° de enero de 1804).</label>
+                <label><input type="radio" name="q10" value="D"> D) Argentina (1816) y Bolivia (1825).</label>
+            </div>
 
-        <button type="button" onclick="calcularNota()">Calcular Nota</button>
-    </form>
+            <button type="button" onclick="calcularNota()">Calcular Nota</button>
+        </form>
 
-    <div id="result"></div>
-</div>
+        <div id="result"></div>
+    </div>
 
-<script>
-    function calcularNota() {
-        const answers = { q1: 'B', q2: 'C', q3: 'B', q4: 'C', q5: 'C', q6: 'A', q7: 'B', q8: 'B', q9: 'B', q10: 'C' };
-        let score = 0;
-        const form = document.getElementById('quizForm');
+    <script>
+        function calcularNota() {
+            const answers = { q1: 'B', q2: 'C', q3: 'B', q4: 'C', q5: 'C', q6: 'A', q7: 'B', q8: 'B', q9: 'B', q10: 'C' };
+            let score = 0;
+            const form = document.getElementById('quizForm');
 
-        for (let q in answers) {
-            const selected = form.querySelector(`input[name="${q}"]:checked`);
-            if (selected && selected.value === answers[q]) {
-                score += 1;
+            for (let q in answers) {
+                const selected = form.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers[q]) {
+                    score += 1;
+                }
+            }
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = `Tu calificación final es: ${score} / 10`;
+            if (score >= 6) {
+                resultDiv.style.color = 'green';
+            } else {
+                resultDiv.style.color = 'red';
             }
         }
+    </script>
 
-        const resultDiv = document.getElementById('result');
-        resultDiv.innerHTML = `Tu calificación final es: ${score} / 10`;
-        if (score >= 6) {
-            resultDiv.style.color = 'green';
-        } else {
-            resultDiv.style.color = 'red';
-        }
-    }
-</script>
-
-</body>
+    </body>
 </html>
